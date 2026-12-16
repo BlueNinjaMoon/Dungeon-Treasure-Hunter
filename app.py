@@ -13,7 +13,7 @@ class Space:
         if self.is_wall:
             return "#"
         else:
-            return ""
+            return "."
 
 class Dungeon(Space):
     def __init__(self,width,height):
@@ -47,12 +47,13 @@ class Dungeon(Space):
         """
         Print each row using each Space object's get_symbol() method. 
         """
-        pass
+        
 
 
 
 def main():
-    pass
+    dugeon = Dungeon(10,10)
+    dugeon.display()
 
 if __name__ == "__main__":
     main()
